@@ -1,0 +1,13 @@
+{
+  "manifest": "analysis\\ambient\\unpacked_ambience\\ambience_manifest.csv",
+  "source_root": "analysis\\ambient\\unpacked_ambience",
+  "output_root": "analysis\\ambient\\unpacked_ambience\\filtered_ambient",
+  "ambient_se_min_seconds": 6.0,
+  "total_input": 64,
+  "kept": 37,
+  "dropped": 27,
+  "kept_bgm": 26,
+  "kept_se": 11,
+  "dropped_bgm": 1,
+  "dropped_se": 26
+}
